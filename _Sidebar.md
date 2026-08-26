@@ -1,2 +1,2 @@
 # Wiki
-* [Asbtract](https://github.com/ArturRenita/artisan-language/wiki/Wiki#abstract)
+* [Basics](https://github.com/ArturRenita/artisan-language/wiki/Basics)
